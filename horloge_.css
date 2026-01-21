@@ -1,0 +1,101 @@
+    body {
+      font-family: system-ui, Arial, sans-serif;
+     background: #0f172a;
+      color: #e5e7eb;
+      margin: 0;
+      
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .app {
+      display: block;
+      width: 360px;
+      border-radius: 18px;
+      box-shadow: 0 20px 40px rgba(0,0,0,.6);
+      overflow: hidden;
+    }
+    #bienvenu{
+        margin-top: 50px;
+        margin-bottom: 100px;
+    }
+    header {
+      text-align: center;
+      padding: 16px;
+      font-size: 1.2rem;
+      border-bottom: 1px solid #1e293b;
+    }
+    nav {
+      display: flex;
+      background: #020617;
+      border-bottom: 1px solid #1e293b;
+    }
+    nav button {
+      flex: 1;
+      padding: 12px;
+      background: none;
+      color: #94a3b8;
+      border: none;
+      font-size: 0.9rem;
+    }
+    nav button.active {
+      color: #22c55e;
+      border-bottom: 2px solid #22c55e;
+    }
+    .view {
+      display: none;
+      padding: 16px;
+    }
+    .view.active { display: block; }
+
+    .clock {
+      font-size: 2.6rem;
+      text-align: center;
+      margin: 30px 0 10px;
+    }
+    .date {
+      text-align: center;
+      color: #94a3b8;
+    }
+
+    button.primary {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #22c55e;
+      color: #022c22;
+      font-weight: bold;
+    }
+    button.secondary {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #1e293b;
+      color: #e5e7eb;
+    }
+
+    .list {
+      margin-top: 10px;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    .timer-display, .chrono-display {
+      font-size: 2rem;
+      text-align: center;
+      margin: 20px 0;
+    }
+    h1{
+        margin: 0;
+        font-family: 'Times New Roman', Times, serif;
+        color: #22c55e;
+    }

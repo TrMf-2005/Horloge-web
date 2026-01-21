@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Horloge Web</title>
+  <link rel="stylesheet" href="horloge_.css">
+</head>
+<center>
+  <body>
+<div id="bienvenu" class="app">
+  <h1>BIENVENU SUR HORLOGE WEB</h1>
+</div>
+<div class="app">
+  <header><strong><h1>HORLOGE</h1></strong></header>
+  <nav>
+    <button class="active" onclick="showView('clock')">Horloge</button>
+    <button onclick="showView('alarm')">Alarme</button>
+    <button onclick="showView('timer')">Minuteur</button>
+    <button onclick="showView('chrono')">Chrono</button>
+  </nav>
+
+  <!-- HORLOGE -->
+  <div id="clock" class="view active">
+    <div class="clock" id="clockTime">00:00:00</div>
+    <div class="date" id="clockDate"></div>
+  </div>
+
+  <!-- ALARME -->
+  <div id="alarm" class="view">
+    <input type="time" id="alarmInput" />
+    <button class="primary" onclick="addAlarm()">Ajouter alarme</button>
+    <div class="list" id="alarmList"></div>
+  </div>
+
+  <!-- MINUTEUR -->
+  <div id="timer" class="view">
+    <input type="number" id="timerMin" placeholder="Minutes" />
+    <input type="number" id="timerSec" placeholder="Secondes" />
+    <div class="timer-display" id="timerDisplay">00:00</div>
+    <button class="primary" onclick="startTimer()">Démarrer</button>
+    <button class="secondary" onclick="pauseTimer()">Pause</button>
+  </div>
+
+  <!-- CHRONOMETRE -->
+  <div id="chrono" class="view">
+    <div class="chrono-display" id="chronoDisplay">00:00.0</div>
+    <button class="primary" onclick="startChrono()">Démarrer</button>
+    <button class="secondary" onclick="lapChrono()">Arrivée (Lap)</button>
+    <button class="secondary" onclick="resetChrono()">Réinitialiser</button>
+    <div class="list" id="lapList"></div>
+  </div>
+</center>
+
+<audio id="alarmSound">
+  <source src="alarm_clock.ogg" type="audio/ogg">
+</audio>
+
+<script src="horloge_.js"></script>
+</body>
+</html>
