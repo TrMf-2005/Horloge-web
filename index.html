@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Horloge Web</title>
   <link rel="stylesheet" href="horloge_.css">
+  <link rel="icon"  href="images.jpg">
+
 </head>
 <center>
   <body>
@@ -14,10 +16,11 @@
 <div class="app">
   <header><strong><h1>HORLOGE</h1></strong></header>
   <nav>
-    <button class="active" onclick="showView('clock')">Horloge</button>
-    <button onclick="showView('alarm')">Alarme</button>
-    <button onclick="showView('timer')">Minuteur</button>
-    <button onclick="showView('chrono')">Chrono</button>
+    <button onclick="showView('clock', this)">Horloge</button>
+    <button onclick="showView('alarm', this)">Alarme</button>
+    <button onclick="showView('timer', this)">Minuteur</button>
+    <button onclick="showView('chrono', this)">Chrono</button>
+
   </nav>
 
   <!-- HORLOGE -->
@@ -56,6 +59,6 @@
   <source src="alarm_clock.ogg" type="audio/ogg">
 </audio>
 
-<script src="horloge_.js"></script>
+<script src="horloge_2.js"></script>
 </body>
 </html>
